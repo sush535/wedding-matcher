@@ -1,0 +1,235 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Wedding Outfit Matcher&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: Arial, Helvetica, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(120deg,#f7f2ea,#efe7dd);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Layout */</p>
+<p class="p1">.container{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap:wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height:100vh;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.left,.right{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.left{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-right:4px solid #e7dfd5;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.right{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#f3ece4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Headings */</p>
+<p class="p1">h1{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Bride Color Buttons */</p>
+<p class="p1">.color-grid{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap:wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.color-btn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:120px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:120px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition:0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:5px solid transparent;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.color-btn:hover{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform:scale(1.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:5px solid #333;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Result Section */</p>
+<p class="p1">.result-card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 10px 25px rgba(0,0,0,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:80%;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.groom-color-box{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:140px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:140px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:20px auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:5px solid #ddd;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.outfit{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:26px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:bold;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.details{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#555;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Mobile Responsive */</p>
+<p class="p1">@media(max-width:900px){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.left,.right{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- LEFT SIDE (BRIDE) --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="left"&gt;</p>
+<p class="p1">&lt;h1&gt;Choose Bride Outfit Color&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="color-grid"&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#8B0000" onclick="match('red')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#800020" onclick="match('maroon')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#FFC0CB" onclick="match('pink')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#FFDAB9" onclick="match('peach')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#2E8B57" onclick="match('green')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#722F37" onclick="match('wine')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#F5F5DC" onclick="match('ivory')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#1E3A5F" onclick="match('blue')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="color-btn" style="background:#FFD700" onclick="match('yellow')"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- RIGHT SIDE (GROOM RESULT) --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="right"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="result-card"&gt;</p>
+<p class="p1">&lt;h1&gt;Perfect Groom Match&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="groomColorBox" class="groom-color-box"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="groomText" class="outfit"&gt;Select a bride color&lt;/div&gt;</p>
+<p class="p1">&lt;div id="details" class="details"&gt;Matching sherwani suggestion will appear here&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">function match(color){</p>
+<p class="p2"><br></p>
+<p class="p1">const matches = {</p>
+<p class="p2"><br></p>
+<p class="p1">red:{</p>
+<p class="p1">color:"#f5f5dc",</p>
+<p class="p1">text:"Ivory / Cream Sherwani",</p>
+<p class="p1">details:"Add maroon safa + antique gold stole + brown mojdi"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">maroon:{</p>
+<p class="p1">color:"#e6d3a3",</p>
+<p class="p1">text:"Champagne Beige Sherwani",</p>
+<p class="p1">details:"Pair with wine stole and gold brooch"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">pink:{</p>
+<p class="p1">color:"#dfe8f5",</p>
+<p class="p1">text:"Powder Blue or Ivory Sherwani",</p>
+<p class="p1">details:"Floral safa + pearl mala"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">peach:{</p>
+<p class="p1">color:"#d3d3d3",</p>
+<p class="p1">text:"Light Grey Sherwani",</p>
+<p class="p1">details:"Pastel stole + minimal embroidery"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">green:{</p>
+<p class="p1">color:"#d4af37",</p>
+<p class="p1">text:"Sand Gold Sherwani",</p>
+<p class="p1">details:"Bottle green safa + gold buttons"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">wine:{</p>
+<p class="p1">color:"#333333",</p>
+<p class="p1">text:"Black or Charcoal Sherwani",</p>
+<p class="p1">details:"Velvet stole + statement brooch"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">ivory:{</p>
+<p class="p1">color:"#d4af37",</p>
+<p class="p1">text:"Soft Gold Sherwani",</p>
+<p class="p1">details:"Blush pink safa + layered mala"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">blue:{</p>
+<p class="p1">color:"#f5f5dc",</p>
+<p class="p1">text:"Cream Sherwani",</p>
+<p class="p1">details:"Royal blue safa + pocket square"</p>
+<p class="p1">},</p>
+<p class="p2"><br></p>
+<p class="p1">yellow:{</p>
+<p class="p1">color:"#87CEEB",</p>
+<p class="p1">text:"White or Sky Blue Kurta",</p>
+<p class="p1">details:"Floral Nehru jacket + tan mojdi"</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("groomColorBox").style.background = matches[color].color;</p>
+<p class="p1">document.getElementById("groomText").innerText = matches[color].text;</p>
+<p class="p1">document.getElementById("details").innerText = matches[color].details;</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
